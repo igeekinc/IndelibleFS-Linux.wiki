@@ -6,8 +6,7 @@ Log files are kept in /var/log/indelible/indelibleFSLogs
 ## Configuration
 Configuration files are in /etc/indelible/com.igeekinc.indelible
 
-##
-Startup scripts
+## Startup scripts
 
 ###Upstart systems
 
